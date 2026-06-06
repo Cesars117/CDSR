@@ -1,0 +1,19 @@
+# System Files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Log Files
+*.log
+
+# Unreferenced Heavy Media
+assets/fotos/
